@@ -277,6 +277,7 @@ export interface StoreOrder {
   id: string; order_no: string; customer_name: string; product_name: string; quantity: number;
   unit_price: number; total: number; refunded: number; status: string; status_label: string;
   address: string; expected_delivery_days: number; transit_days: number; overdue: boolean; created_at: string;
+  tracking_no?: string; carrier?: string; destination_country?: string;
   events: {id: string; status: string; description: string; created_at: string}[];
   ledger: {id: string; kind: string; amount: number; mode: string; created_at: string}[];
 }
