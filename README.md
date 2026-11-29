@@ -25,17 +25,21 @@
 
 ## 界面预览
 
-| 运营台（满意度 + 指标） | 模型与成本（台账/费率/延迟） |
+| 物流巡检与索赔（定制核心） | 运营台（满意度 + 指标） |
 | --- | --- |
-| ![运营台](docs/screenshots/01-dashboard.png) | ![模型与成本](docs/screenshots/02-models-cost.png) |
+| ![索赔台账](docs/screenshots/08-claims.png) | ![运营台](docs/screenshots/01-dashboard.png) |
 
-| 工单列表（CSV 导出） | 客户门户 |
+| 模型与成本（台账/费率/延迟） | 工单列表（CSV 导出） |
 | --- | --- |
-| ![工单列表](docs/screenshots/03-tickets-csv.png) | ![客户门户](docs/screenshots/07-customer-portal.png) |
+| ![模型与成本](docs/screenshots/02-models-cost.png) | ![工单列表](docs/screenshots/03-tickets-csv.png) |
 
-| 订单管理 | 链路追踪（Jaeger） | 登录页 |
-| --- | --- | --- |
-| ![订单](docs/screenshots/04-orders.png) | ![Jaeger](docs/screenshots/05-jaeger.png) | ![登录](docs/screenshots/06-login.png) |
+| 客户门户 | 订单管理 |
+| --- | --- |
+| ![客户门户](docs/screenshots/07-customer-portal.png) | ![订单](docs/screenshots/04-orders.png) |
+
+| 链路追踪（Jaeger） | 登录页 |
+| --- | --- |
+| ![Jaeger](docs/screenshots/05-jaeger.png) | ![登录](docs/screenshots/06-login.png) |
 
 ## 增强贡献（本仓库相对上游的独立工作）
 
